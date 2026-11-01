@@ -1,0 +1,19 @@
+{ pkgs, ... }:
+
+# locally built  packages to be added here
+let
+  #
+  # ardm = pkgs.appimageTools.wrapAppImage {
+  #   pname = "ardm";
+  #   version = "1.2.3";
+  #   src = pkgs.fetchurl {
+  #     url = "https://github.com/OWNER/ardm/releases/download/v1.2.3/ARDM-1.2.3-x86_64.AppImage";
+  #     hash = "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=";
+  #   };
+  # };
+in
+{
+  home.packages = with pkgs; [
+    # livescore-cli  # needs the ./pkgs overlay + livescore-src input, unwired
+  ];
+}

@@ -1,0 +1,11 @@
+# Nix build outputs
+result
+result-*
+
+# Editor / tool noise
+.direnv/
+
+# Python noise from packaging experiments
+.venv/
+__pycache__/
+
