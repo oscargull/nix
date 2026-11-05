@@ -1,0 +1,31 @@
+pkgs/anyr/default.nix
+  s_597bd33d95e95a::t_318058bf13fab3 3-9
+  s_597bd33d95e95a::t_003ef4a9b875ca 1-2
+  s_597bd33d95e95a::t_a156e818ff8a50 10-12
+pkgs/default.nix
+  s_bc48f44ceed379::t_e89669bcb2b69c 4-6,8-9,12,16,18-19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0a3c90c8672f2e971031e418a05404b620c09524",
+  "prompts": {},
+  "sessions": {
+    "s_597bd33d95e95a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ae971b70-a345-4c00-8444-8203e3041b2f",
+        "model": "unknown"
+      },
+      "human_author": "oscargull <oscar@gullon.org>"
+    },
+    "s_bc48f44ceed379": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a1984a-818e-7da1-87cd-9c7ada5e7d93",
+        "model": "unknown"
+      },
+      "human_author": "oscargull <oscar@gullon.org>"
+    }
+  }
+}
