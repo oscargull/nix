@@ -14,6 +14,6 @@ let
 in
 {
   home.packages = with pkgs; [
-    # livescore-cli  # needs the ./pkgs overlay + livescore-src input, unwired
+    anyr  # from pkgs/anyr via self.overlays.default (anytype-src flake input)
   ];
 }

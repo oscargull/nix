@@ -9,6 +9,11 @@
       url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
+    anytype-src = {
+      url = "github:stevelr/anytype/anyr-v0.5.3";
+      flake = false;
+    };
   };
 
   outputs = { self, nixpkgs, home-manager, ... }@inputs:
@@ -41,8 +46,8 @@
       #   home-manager switch --flake .#og@main-pc
       homeConfigurations = {
         "og@main-pc" = home-manager.lib.homeManagerConfiguration {
-	  # pkgs = nixpkgs.legacyPackages.${system}.extend self.overlays.default;
-          pkgs = nixpkgs.legacyPackages.${system};
+          pkgs = nixpkgs.legacyPackages.${system}.extend self.overlays.default;
+          # pkgs = nixpkgs.legacyPackages.${system};
           modules = [
             ./hosts/main-pc/home.nix
           ];
@@ -65,14 +70,14 @@
 
       # packages.${system} = import ./pkgs {
       #  pkgs = nixpkgs.legacyPackages.${system};
-      #  inherit (inputs) mypkg-src;
+      #  inherit (inputs) anytype-src;
       #};
 
-      # overlays.default =
-      # final: prev:
-      #  import ./pkgs {
-      #    pkgs = final;
-      #    inherit (inputs) mypkg-src;
-      #  };
+      overlays.default =
+        final: prev:
+        import ./pkgs {
+          pkgs = final;
+          inherit (inputs) anytype-src;
+        };
     };
 }

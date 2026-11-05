@@ -1,5 +1,22 @@
 {
   "nodes": {
+    "anytype-src": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1787618679,
+        "narHash": "sha256-aLQMF7C7wssWl4rC4YU/bzjyvYbsnYusKPo4RIpY8h0=",
+        "owner": "stevelr",
+        "repo": "anytype",
+        "rev": "c412a39ca0db52ced347af2b598f4bd26029f72e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "stevelr",
+        "ref": "anyr-v0.5.3",
+        "repo": "anytype",
+        "type": "github"
+      }
+    },
     "home-manager": {
       "inputs": {
         "nixpkgs": [
@@ -38,6 +55,7 @@
     },
     "root": {
       "inputs": {
+        "anytype-src": "anytype-src",
         "home-manager": "home-manager",
         "nixpkgs": "nixpkgs"
       }

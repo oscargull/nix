@@ -5,7 +5,7 @@
   # move to home.nix
   home.packages = with pkgs; [
     thunderbird
-    #mistral-vibe
+    mistral-vibe
     lazygit
     lazydocker
     pup
