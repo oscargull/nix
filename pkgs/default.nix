@@ -2,20 +2,30 @@
 # registered here.
 #
 # Exposed by flake.nix via overlays.default:
-#   pkgs.anyr inside any host module (homeConfigurations pkgs is extended
-#   with self.overlays.default)
+#   pkgs.anyr, pkgs.goodreads-mcp inside any host module (homeConfigurations
+#   pkgs is extended with self.overlays.default)
 #
 # pkgs/livescore-cli/ and pkgs/metatron/ are unwired on purpose —
 # see the comments in those files.
 {
   pkgs,
   anytype-src,
+  goodreads-mcp-src,
+  mcp1-src,
 }:
 
 {
-  # `src` is the anytype-src flake input (flake.lock pins rev+hash);
-  # see the package file for how it's used.
+  # `src` arguments are flake inputs (flake.lock pins rev+hash);
+  # see each package file for how src is used.
   anyr = pkgs.callPackage ./anyr {
     src = anytype-src;
+  };
+
+  goodreads-mcp = pkgs.callPackage ./goodreads-mcp {
+    src = goodreads-mcp-src;
+  };
+
+  mcp1 = pkgs.callPackage ./mcp1 {
+    src = mcp1-src;
   };
 }

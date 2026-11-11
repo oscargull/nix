@@ -14,6 +14,18 @@
       url = "github:stevelr/anytype/anyr-v0.5.3";
       flake = false;
     };
+
+    goodreads-mcp-src = {
+      url = "github:shreeyachand/goodreads-mcp/v0.1.1";
+      flake = false;
+    };
+
+    # mcp python SDK, 1.x line — nixpkgs' mcp is 2.x (FastMCP removed),
+    # goodreads-mcp still needs the 1.x API
+    mcp1-src = {
+      url = "github:modelcontextprotocol/python-sdk/v1.30.0";
+      flake = false;
+    };
   };
 
   outputs = { self, nixpkgs, home-manager, ... }@inputs:
@@ -70,14 +82,14 @@
 
       # packages.${system} = import ./pkgs {
       #  pkgs = nixpkgs.legacyPackages.${system};
-      #  inherit (inputs) anytype-src;
+      #  inherit (inputs) anytype-src goodreads-mcp-src mcp1-src;
       #};
 
       overlays.default =
         final: prev:
         import ./pkgs {
           pkgs = final;
-          inherit (inputs) anytype-src;
+          inherit (inputs) anytype-src goodreads-mcp-src mcp1-src;
         };
     };
 }

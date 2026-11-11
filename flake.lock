@@ -17,6 +17,23 @@
         "type": "github"
       }
     },
+    "goodreads-mcp-src": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1788308530,
+        "narHash": "sha256-YHl4ygIYHyzbRI95pd2KQvdTge/q/QX5pViOFG2o80o=",
+        "owner": "shreeyachand",
+        "repo": "goodreads-mcp",
+        "rev": "785577a6823bb086ca813d515ea73ce3c91b4b41",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shreeyachand",
+        "ref": "v0.1.1",
+        "repo": "goodreads-mcp",
+        "type": "github"
+      }
+    },
     "home-manager": {
       "inputs": {
         "nixpkgs": [
@@ -34,6 +51,23 @@
       "original": {
         "owner": "nix-community",
         "repo": "home-manager",
+        "type": "github"
+      }
+    },
+    "mcp1-src": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1788576733,
+        "narHash": "sha256-EkmTqsK+vBJcURuwFkhtNJMFgtzgw/7Cd+Fpav4P/ko=",
+        "owner": "modelcontextprotocol",
+        "repo": "python-sdk",
+        "rev": "8c2fa6eabacde869d75568e33b9d466b58c2f512",
+        "type": "github"
+      },
+      "original": {
+        "owner": "modelcontextprotocol",
+        "ref": "v1.30.0",
+        "repo": "python-sdk",
         "type": "github"
       }
     },
@@ -56,7 +90,9 @@
     "root": {
       "inputs": {
         "anytype-src": "anytype-src",
+        "goodreads-mcp-src": "goodreads-mcp-src",
         "home-manager": "home-manager",
+        "mcp1-src": "mcp1-src",
         "nixpkgs": "nixpkgs"
       }
     }

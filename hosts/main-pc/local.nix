@@ -15,5 +15,6 @@ in
 {
   home.packages = with pkgs; [
     anyr  # from pkgs/anyr via self.overlays.default (anytype-src flake input)
+    goodreads-mcp  # from pkgs/goodreads-mcp + pkgs/mcp1 via self.overlays.default
   ];
 }
