@@ -1,0 +1,23 @@
+pkgs/goodreads-mcp/default.nix
+  s_bc48f44ceed379::t_c648844490cbf6 1-33
+pkgs/mcp1/default.nix
+  s_bc48f44ceed379::t_bbf808298dd57e 1-47
+pkgs/default.nix
+  s_bc48f44ceed379::t_829112eeb649d9 5-6,13-14,18-19,23-30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "798ae1cfac7b2d3e49c9ee5a811902e4d965953a",
+  "prompts": {},
+  "sessions": {
+    "s_bc48f44ceed379": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a1984a-818e-7da1-87cd-9c7ada5e7d93",
+        "model": "unknown"
+      },
+      "human_author": "oscargull <oscar@gullon.org>"
+    }
+  }
+}
