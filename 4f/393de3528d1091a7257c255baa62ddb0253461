@@ -1,0 +1,19 @@
+modules/home/calibre-books.nix
+  s_1109ae3e88f867::t_ec473a7e41bb22 1-32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4f393de3528d1091a7257c255baa62ddb0253461",
+  "prompts": {},
+  "sessions": {
+    "s_1109ae3e88f867": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a197e2-3800-7242-9b2f-2eb763094a5a",
+        "model": "unknown"
+      },
+      "human_author": "oscargull <oscar@gullon.org>"
+    }
+  }
+}
