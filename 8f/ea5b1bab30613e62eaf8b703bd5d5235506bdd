@@ -1,0 +1,34 @@
+pkgs/grimmory-mcp/default.nix
+  s_bc48f44ceed379::t_d72c7568f68b6d 9,14,23-24
+  s_bc48f44ceed379::t_4cb269924e013d 1-5,10-13,15,18,22,25-34
+  s_bc48f44ceed379::t_6745803bc20c2f 6-8,16-17,19-21
+  s_bc48f44ceed379::t_9f1662211d9b65 35-37
+pkgs/anthropic-proxy/default.nix
+  s_bc48f44ceed379::t_c65d03cc99107c 1-26
+modules/home/calibre-books.nix
+  s_1109ae3e88f867::t_ec473a7e41bb22 1-32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8fea5b1bab30613e62eaf8b703bd5d5235506bdd",
+  "prompts": {},
+  "sessions": {
+    "s_1109ae3e88f867": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a197e2-3800-7242-9b2f-2eb763094a5a",
+        "model": "unknown"
+      },
+      "human_author": "oscargull <oscar@gullon.org>"
+    },
+    "s_bc48f44ceed379": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a1984a-818e-7da1-87cd-9c7ada5e7d93",
+        "model": "unknown"
+      },
+      "human_author": "oscargull <oscar@gullon.org>"
+    }
+  }
+}
