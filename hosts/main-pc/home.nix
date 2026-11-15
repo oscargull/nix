@@ -24,6 +24,7 @@
   imports = [
     ../../modules/home/common.nix
     ../../modules/home/dsh.nix
+    ../../modules/home/calibre-books.nix
 
     ./base.nix
     ./cli.nix
