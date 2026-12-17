@@ -1,0 +1,113 @@
+modules/home/anthropic-proxy.nix
+  s_bc48f44ceed379::t_94a451c098f83f 1-33,37
+  s_3d29ce70929541::t_9241338d513d7a 34-36,38-39
+pkgs/anthropic-proxy/default.nix
+  s_bc48f44ceed379::t_c65d03cc99107c 1-23
+pkgs/grimmory-mcp/default.nix
+  s_bc48f44ceed379::t_4cb269924e013d 1-5,10-13,15,18-21
+  s_bc48f44ceed379::t_d72c7568f68b6d 9,14
+  s_bc48f44ceed379::t_6745803bc20c2f 6-8,16-17
+  s_bc48f44ceed379::t_59881c4c91503d 22-24
+.sops.yaml
+  s_bc48f44ceed379::t_988cc63f25e1b0 1-5
+modules/home/affine.nix
+  s_bc48f44ceed379::t_2ed41029d76f55 1-29
+pkgs/affine/default.nix
+  s_bc48f44ceed379::t_e172c70068492e 1-43
+flake.nix
+  s_3d29ce70929541::t_f43c758001c651 12-14,31-54,57,62,78-79,82-86,88,94,110
+hosts/ai-server/configuration.nix
+  s_3d29ce70929541::t_5d06e58ac2d0d2 1,12
+hosts/ai-server/hardware-configuration.nix
+  s_3d29ce70929541::t_11a1dc7bf54f83 1
+hosts/home-server/configuration.nix
+  s_3d29ce70929541::t_f675f553d29608 1,4-218
+hosts/home-server/flake.lock
+  s_3d29ce70929541::t_396ecae2c4c7eb 1-49
+hosts/home-server/flake.nix
+  s_3d29ce70929541::t_fb4131f5a93bbc 1-27
+hosts/home-server/hardware-configuration.nix
+  s_3d29ce70929541::t_526bf414b49ee6 1-4,7-23
+hosts/home-server/home.nix
+  s_3d29ce70929541::t_578069f457d09b 1-9
+hosts/home-server/home/mcp/anki.nix
+  s_3d29ce70929541::t_f620fb323ea802 1-19
+hosts/home-server/home/mcp/default.nix
+  s_3d29ce70929541::t_fc45118cf32aa6 1-20
+hosts/home-server/home/mcp/joplin.nix
+  s_3d29ce70929541::t_ebc2aa03b52f13 1-7,9-11,13-17
+hosts/home-server/home/mcp/navidrome.nix
+  s_3d29ce70929541::t_8e3adb2e6a34eb 1-19
+hosts/home-server/home/mcp/searxng.nix
+  s_3d29ce70929541::t_49071fb2fe1d9f 1-17
+hosts/home-server/home/services/calibre-books.nix
+  s_3d29ce70929541::t_f9e16dd255df3a 1,6
+hosts/home-server/home/services/calibre-comics.nix
+  s_3d29ce70929541::t_58a91648a5690b 1-23
+hosts/home-server/home/services/default.nix
+  s_3d29ce70929541::t_9cd2daf2ff3bef 1,4-7
+hosts/home-server/home/services/joplin-sync-api.nix
+  s_3d29ce70929541::t_ad53c2da353bc7 1-26
+hosts/home-server/services/anki-headless.nix
+  s_3d29ce70929541::t_276af4d414393b 3-4,6-11,13-18
+hosts/home-server/services/default.nix
+  s_3d29ce70929541::t_b6c0461ce31c37 1-6
+hosts/home-server/services/joplin-cli.nix
+  s_3d29ce70929541::t_2008895b6beb0c 1-69
+hosts/main-pc/home.nix
+  s_3d29ce70929541::t_336b089e3925ae 7-9,12-13,15-19,22-34
+hosts/main-pc/packages.nix
+  s_3d29ce70929541::t_e987bb19818faf 1,5-13,15-37,39-43,45-83,85-89,91-92,94-95,97-99,101,104-105,110,112,115-119,121-123,125-126,129-130,132-136
+modules/home/common.nix
+  s_3d29ce70929541::t_a5ac179e3d876a 1,4
+modules/home/dsh.nix
+  s_3d29ce70929541::t_5e6babf7119cc2 1,7
+modules/nixos/common.nix
+  s_3d29ce70929541::t_ca797aa77beee2 1
+modules/nixos/docker.nix
+  s_3d29ce70929541::t_84b6a2e25f11e1 1
+modules/nixos/tailscale.nix
+  s_3d29ce70929541::t_554d92aa2b0034 1
+pkgs/default.nix
+  s_3d29ce70929541::t_e959e62f369522 1-2,8-9,26-48
+pkgs/livescore-cli/default.nix
+  s_3d29ce70929541::t_c3a0cdfe179933 1
+pkgs/metatron/default.nix
+  s_3d29ce70929541::t_7fb64aace37a8b 1,22
+snippets/appimage.nix
+  s_3d29ce70929541::t_635bd5bc9a39f7 16
+snippets/go-from-git.nix
+  s_3d29ce70929541::t_aac7620613c04b 3
+snippets/overlay.nix
+  s_3d29ce70929541::t_d40d50d4a94295 1-3,5
+snippets/python-from-git.nix
+  s_3d29ce70929541::t_24dc4776adecb1 31
+snippets/python-requirements.nix
+  s_3d29ce70929541::t_4c6a273637bfee 1,43
+snippets/rust-from-git.nix
+  s_3d29ce70929541::t_f768ea948b6542 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0f3d3a1d835dfe21788481b9273e1529db18c5e8",
+  "prompts": {},
+  "sessions": {
+    "s_3d29ce70929541": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3a9e1b8d-ff07-4544-b992-229f2d37577c",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "oscargull <oscar@gullon.org>"
+    },
+    "s_bc48f44ceed379": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a1984a-818e-7da1-87cd-9c7ada5e7d93",
+        "model": "unknown"
+      },
+      "human_author": "oscargull <oscar@gullon.org>"
+    }
+  }
+}
