@@ -28,4 +28,4 @@ python3Packages.buildPythonApplication rec {
   ];
 }
 
-# for a requirements.txt projec see python-requirements.nix
+# for a requirements.txt project see python-requirements.nix

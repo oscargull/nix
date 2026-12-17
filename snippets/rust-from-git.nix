@@ -1,6 +1,6 @@
 # buildRustPackage skeletons
 # test standalone:
-#   nix-build -E 'with import <nixpkgs> {}; callPackage ./rust-go-from-git.nix {}'
+#   nix-build -E 'with import <nixpkgs> {}; callPackage ./rust-from-git.nix {}'
 { lib, rustPlatform, fetchFromGitHub }:
 
 let

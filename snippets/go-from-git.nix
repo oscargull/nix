@@ -1,6 +1,6 @@
 # buildGoModule skeletons
 # test with:
-#   nix-build -E 'with import <nixpkgs> {}; callPackage ./rust-go-from-git.nix {}'
+#   nix-build -E 'with import <nixpkgs> {}; callPackage ./go-from-git.nix {}'
 { lib, buildGoModule, fetchFromGitHub }:
 
 let

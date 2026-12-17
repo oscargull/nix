@@ -1,13 +1,4 @@
-# metatron. AI automated pentestng tools
-#
-# if an import breaks on one of those jumps, pin that package
-# back inline, e.g.:
-#   (ps.primp.overridePythonAttrs (old: rec {
-#     version = "1.2.1";
-#     src = pkgs.python3Packages.fetchPypi {
-#       pname = "primp"; inherit version; hash = lib.fakeHash;
-#     };
-#   }))
+# dev shell for metatron, an AI-assisted pentesting tool
 { pkgs ? import <nixpkgs> { } }:
 
 let
@@ -28,10 +19,8 @@ let
     requests
     rich
     typing-extensions
-    litellm # appended unpinned in requirements.txt
+    litellm
 
-    # transitive deps (certifi, charset-normalizer, soupsieve, mdurl,
-    # markdown-it-py, urllib3, h11, httpcore) ride along automatically
   ]);
 in
 pkgs.mkShell {

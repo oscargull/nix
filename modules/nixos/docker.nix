@@ -1,5 +1,4 @@
-# docker 
-# import on the NixOS hosts that run containers
+# for hosts that run containers
 { pkgs, ... }:
 
 {

@@ -1,11 +1,10 @@
-# DeepSeek Harness (dsh) web UI launcher.
-#
+# DeepSeek Harness (dsh) web UI launcher
 { config, pkgs, ... }:
 
 let
   dsh-web = pkgs.writeShellApplication {
     name = "dsh-web";
-    runtimeInputs = [ pkgs.nodejs_22 ]; # pin whatever version dsh currently needs
+    runtimeInputs = [ pkgs.nodejs_22 ];
     text = ''
       exec npx --yes @deepseek-ai/dsh web "$@"
     '';
@@ -41,21 +40,4 @@ in
       settings.Keywords = "deepseek;harness;llm;ai;interface;browser;";
     };
   };
-
-  # always-on daemon variant.
-  # swap the desktop entries above for this
-  #
-  # systemd.user.services.dsh-web = {
-  #   Unit = {
-  #     Description = "DeepSeek Harness web UI";
-  #     After = [ "network.target" ];
-  #   };
-  #   Service = {
-  #     ExecStart = "${dsh-web}/bin/dsh-web";
-  #     Restart = "on-failure";
-  #     RestartSec = 5;
-  #     # NOTE: if DEEPSEEK_API_KEY ever needs to reach the service, load its contents with LoadCredential instead
-  #   };
-  #   Install.WantedBy = [ "default.target" ];
-  # };
 }

@@ -1,5 +1,4 @@
-# tailscale
-# import on the hosts that join the tailnet
+# for hosts that join the tailnet
 { ... }:
 
 {

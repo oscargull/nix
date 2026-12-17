@@ -1,0 +1,5 @@
+# who can decrypt secrets/ — the age identity is ~/.config/sops/age/keys.txt
+# (never committed); edit secret values with: sops secrets/secrets.yaml
+creation_rules:
+  - path_regex: ^secrets/.*\.yaml$
+    age: age1ezfu59crsk6v09am769w2etqzc96aj5j8y0yly07e8mfhpxump2sf8n0y6

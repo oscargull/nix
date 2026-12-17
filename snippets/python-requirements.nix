@@ -1,3 +1,4 @@
+# package a project that only ships a requirements.txt
 # pyproject-nix:
 # 	- reads requirements.txt
 #	- maps pip names to nixpkgs attributes
@@ -39,7 +40,7 @@
             packages = [ pythonEnv ];
             shellHook = ''
               export PYTHONPATH="$PWD:$PYTHONPATH"
-              echo "mypkg dev shell — run: python mypkg.py -t bpl"
+              echo "mypkg dev shell — run: python mypkg.py"
             '';
           };
 

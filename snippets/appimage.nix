@@ -13,7 +13,7 @@ let
     version = "1.2.3";
 
     src = pkgs.fetchurl {
-      url = "https://github.com/OWNER/mypkg/releases/download/v1.2.3/MYPKG-1.2.3-x86_64.AppImage"; # TODO smart url
+      url = "https://github.com/OWNER/mypkg/releases/download/v1.2.3/MYPKG-1.2.3-x86_64.AppImage";
       hash = "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="; # get hash first
     };
 

@@ -1,47 +1,35 @@
 { pkgs, ... }:
 
 {
-  # me
-  home.username = "og";
-  home.homeDirectory = "/home/og";
-
-  # Shared home-manager settings live in modules/home/ and are imported
-  # below (allowUnfree moved there so other machines can share it).
-
-  # This value determines the Home Manager release that your configuration is
-  # compatible with. This helps avoid breakage when a new Home Manager release
-  # introduces backwards incompatible changes.
-  #
-  # You should not change this value, even if you update Home Manager. If you do
-  # want to update the value, then make sure to first check the Home Manager
-  # release notes.
-  home.stateVersion = "25.11"; # Please read the comment before changing.
-
-  # GPU on non-NixOS
-  # run `sudo .../non-nixos-gpu-setup`
-  targets.genericLinux.enable = true;
-
   imports = [
     ../../modules/home/common.nix
     ../../modules/home/dsh.nix
-    ../../modules/home/calibre-books.nix
-
-    ./base.nix
-    ./cli.nix
-    ./gui.nix
-    ./review.nix
-    ./local.nix
+    ../../modules/home/anthropic-proxy.nix
+    ../../modules/home/affine.nix
+    ./packages.nix
   ];
 
-  # TODO dotfiles
-  home.file = {
-  };
+  home.username = "og";
+  home.homeDirectory = "/home/og";
 
-  # TODO environment variables
-  home.sessionVariables = {
-    # EDITOR = "emacs";
-  };
+  # release this config was first written for; not the one in use
+  home.stateVersion = "25.11";
 
-  # Let Home Manager install and manage itself.
+  # GPU drivers and desktop integration on a non-NixOS distro
+  targets.genericLinux.enable = true;
+
   programs.home-manager.enable = true;
+
+  programs.librewolf = {
+    enable = true;
+    profiles.default = {
+      # needs the NUR overlay, see flake.nix
+      extensions.packages = with pkgs.nur.repos.rycee.firefox-addons; [
+        bitwarden
+        foxyproxy-standard
+      ];
+      # enable add-ons without the first-run approval click
+      settings."extensions.autoDisableScopes" = 0;
+    };
+  };
 }

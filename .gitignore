@@ -5,6 +5,9 @@ result-*
 # Editor / tool noise
 .direnv/
 
+# Agents
+.claude
+
 # Python noise from packaging experiments
 .venv/
 __pycache__/

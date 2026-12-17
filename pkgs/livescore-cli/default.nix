@@ -1,4 +1,4 @@
-# football livescores cli from github:codeezer/livescore-cli,
+# football live scores CLI, from github:codeezer/livescore-cli
 {
   stdenv,
   makeWrapper,
